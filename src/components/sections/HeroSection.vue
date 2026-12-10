@@ -28,7 +28,7 @@ const typed = useTyping(ROLES);
       </p>
       <div class="hero__actions">
         <a href="#projetos" class="btn btn--primary">Ver projetos <PhArrowUpRight :size="18" /></a>
-        <a :href="curriculo" download class="btn btn--ghost"><PhDownloadSimple :size="18" /> Currículo</a>
+        <a :href="curriculo" download="Curriculo-Ingrid-Aquino.pdf" class="btn btn--ghost"><PhDownloadSimple :size="18" /> Currículo</a>
       </div>
     </div>
 
