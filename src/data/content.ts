@@ -13,6 +13,7 @@ import blog from "../assets/blogpessoal.svg";
 import falaMemo from "../assets/falamemo.svg";
 import jactoFlow from "../assets/jactoflow.svg";
 import agentes from "../assets/agentes.svg";
+import puzzlebook from "../assets/puzzlebook.svg";
 
 export const profile = {
   name: "Ingrid Aquino",
@@ -174,6 +175,15 @@ export const projects: Project[] = [
     image: agentes,
     link: "https://agentes-subagentes.netlify.app/",
   },
+  {
+    id: "puzzlebook",
+    name: "Puzzlebook",
+    description:
+      "Um storybook interativo de componentes Vue 3 em forma de quebra-cabeça. O código de uso de cada componente vira peças: tire uma e veja o componente mudar ao vivo, com a explicação do que aconteceu. Tem modo quebra-cabeça para remontar o código e comparação do mesmo uso em Vue, React e Angular.",
+    tags: ["Vue 3", "Design System", "Documentação interativa", "React", "Angular"],
+    image: puzzlebook,
+    link: "https://ia-puzzlebook.netlify.app/",
+  },
 ];
 
 export type Arc = {
@@ -219,9 +229,9 @@ export const arcs: Arc[] = [
     title: "IA encontra IA",
     jp: "人工知能編",
     summary:
-      "Novos horizontes: um sistema completo de gestão industrial feito em equipe na Univesp e experimentos com agentes e subagentes de inteligência artificial.",
-    stack: ["Projeto Integrador", "Trabalho em equipe", "Agentes de IA"],
-    projectIds: ["jactoflow", "agentes"],
+      "Novos horizontes: um sistema de gestão industrial feito em equipe na Univesp, experimentos com agentes e subagentes de inteligência artificial e um storybook de componentes que se explicam sozinhos.",
+    stack: ["Vue 3", "Projeto Integrador", "Agentes de IA", "Documentação interativa"],
+    projectIds: ["jactoflow", "agentes", "puzzlebook"],
   },
   {
     number: "05",

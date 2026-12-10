@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1c1b23"/><stop offset="1" stop-color="#0e0d12"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".04"/></pattern>
+    <path id="pc" d="M0 0h34a16 16 0 1 1 32 0h34v34a16 16 0 1 0 0 32v34H66a16 16 0 1 0-32 0H0V66a16 16 0 1 1 0-32z"/>
+  </defs>
+  <rect width="800" height="500" fill="url(#g)"/><rect width="800" height="500" fill="url(#grid)"/>
+  <g stroke-width="3">
+    <use href="#pc" x="250" y="90" fill="#16151c" stroke="#a855f7"/>
+    <use href="#pc" x="350" y="90" fill="#16151c" stroke="#c084fc"/>
+    <use href="#pc" x="250" y="190" fill="#16151c" stroke="#c084fc"/>
+    <use href="#pc" x="470" y="160" fill="#16151c" stroke="#4ade80" transform="rotate(12 520 210)"/>
+  </g>
+  <g font-family="monospace" font-size="20" text-anchor="middle">
+    <text x="300" y="146" fill="#c084fc">&lt;Btn</text>
+    <text x="400" y="146" fill="#c9c8d4">:size</text>
+    <text x="300" y="246" fill="#c9c8d4">@click</text>
+    <text x="520" y="216" fill="#4ade80" transform="rotate(12 520 210)">/&gt;</text>
+  </g>
+  <path d="M370 250h60" stroke="#4ade80" stroke-width="2.5" stroke-dasharray="6 6"/>
+  <text x="400" y="380" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="60" fill="#f4f3fa">Puzzle<tspan fill="#a855f7">book</tspan></text>
+  <text x="400" y="422" text-anchor="middle" font-family="monospace" font-size="18" fill="#8b8a99">componentes que se explicam</text>
+</svg>
