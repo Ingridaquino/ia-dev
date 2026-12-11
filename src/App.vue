@@ -3,6 +3,7 @@ import { nextTick, onBeforeUnmount, ref } from "vue";
 import TheIntro from "./components/TheIntro.vue";
 import TheHeader from "./components/TheHeader.vue";
 import TheFooter from "./components/TheFooter.vue";
+import BackToTop from "./components/BackToTop.vue";
 import HeroSection from "./components/sections/HeroSection.vue";
 import AboutSection from "./components/sections/AboutSection.vue";
 import SkillsSection from "./components/sections/SkillsSection.vue";
@@ -36,4 +37,5 @@ onBeforeUnmount(() => stopReveal());
     <ContactSection />
   </main>
   <TheFooter />
+  <BackToTop />
 </template>
