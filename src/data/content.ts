@@ -14,6 +14,7 @@ import falaMemo from "../assets/falamemo.svg";
 import jactoFlow from "../assets/jactoflow.svg";
 import agentes from "../assets/agentes.svg";
 import puzzlebook from "../assets/puzzlebook.svg";
+import hooks from "../assets/hooks.svg";
 
 export const profile = {
   name: "Ingrid Aquino",
@@ -184,6 +185,16 @@ export const projects: Project[] = [
     image: puzzlebook,
     link: "https://ia-puzzlebook.netlify.app/",
   },
+  {
+    id: "hooks",
+    name: "Quebra-cabeça dos hooks",
+    description:
+      "Guia interativo para entender os hooks de React, Vue e Angular e a diferença entre eles. Tem um contador ao vivo que mostra o que cada framework executa de novo, um quebra-cabeça de 24 peças (useState, ref(), signal(), onMounted, ngOnInit…), explicações por nível (do “para crianças” ao sênior) e um comparativo lado a lado.",
+    tags: ["Vue 3", "Vite", "i18n (PT · EN · ES)", "a11y", "React vs Vue vs Angular"],
+    image: hooks,
+    link: "https://quebra-cabeca-hooks.netlify.app/",
+    repo: "https://github.com/Ingridaquino/Quebra-cabe-a-de-hooks-Vue-React-e-Angular",
+  },
 ];
 
 export type Arc = {
@@ -229,9 +240,9 @@ export const arcs: Arc[] = [
     title: "IA encontra IA",
     jp: "人工知能編",
     summary:
-      "Novos horizontes: um sistema de gestão industrial feito em equipe na Univesp, experimentos com agentes e subagentes de inteligência artificial e um storybook de componentes que se explicam sozinhos.",
+      "Novos horizontes: um sistema de gestão industrial feito em equipe na Univesp, experimentos com agentes e subagentes de inteligência artificial, um storybook de componentes que se explicam sozinhos e um quebra-cabeça para entender os hooks de React, Vue e Angular.",
     stack: ["Vue 3", "Projeto Integrador", "Agentes de IA", "Documentação interativa"],
-    projectIds: ["jactoflow", "agentes", "puzzlebook"],
+    projectIds: ["jactoflow", "agentes", "puzzlebook", "hooks"],
   },
   {
     number: "05",
