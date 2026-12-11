@@ -4,17 +4,11 @@
 //  e (se quiser) referencie o `id` dele em um arco de `arcs`.
 // ============================================================
 
-import balleBot from "../assets/ballebot.svg";
-import buscador from "../assets/buscador.svg";
-import todo from "../assets/addandremo.svg";
-import bookstan from "../assets/bookstan.svg";
-import squirtle from "../assets/squirtle.svg";
-import blog from "../assets/blogpessoal.svg";
-import falaMemo from "../assets/falamemo.svg";
 import jactoFlow from "../assets/jactoflow.svg";
 import agentes from "../assets/agentes.svg";
 import puzzlebook from "../assets/puzzlebook.svg";
 import hooks from "../assets/hooks.svg";
+import puzzleLab from "../assets/puzzle-lab.svg";
 
 export const profile = {
   name: "Ingrid Aquino",
@@ -103,62 +97,6 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    id: "ballebot",
-    name: "BalleBot",
-    description: "Página de apresentação de um bot, feita para treinar layout e responsividade.",
-    tags: ["HTML", "CSS", "JavaScript"],
-    image: balleBot,
-    link: "https://ingridaquino.github.io/balle-bot/",
-  },
-  {
-    id: "todo",
-    name: "ToDo List",
-    description: "Lista de tarefas para adicionar e remover itens, manipulando o DOM.",
-    tags: ["HTML", "CSS", "JavaScript"],
-    image: todo,
-    repo: "https://github.com/Ingridaquino/add-remove",
-  },
-  {
-    id: "cep",
-    name: "Buscador CEP",
-    description: "Busca de endereço pelo CEP, consumindo uma API pública.",
-    tags: ["JavaScript", "API REST"],
-    image: buscador,
-    link: "https://frabjous-marzipan-5fc57e.netlify.app",
-  },
-  {
-    id: "bookstan",
-    name: "Bookstan",
-    description: "Vitrine de livros com componentes em React.",
-    tags: ["React", "CSS"],
-    image: bookstan,
-    link: "https://book-stan.netlify.app/",
-  },
-  {
-    id: "squirtle",
-    name: "Squirtle",
-    description: "Site para uma ONG, com foco em conteúdo e navegação simples.",
-    tags: ["React", "CSS"],
-    image: squirtle,
-    link: "https://squirtle-ong.netlify.app",
-  },
-  {
-    id: "blog",
-    name: "Blog Pessoal",
-    description: "Blog em React integrado a uma API em Java / Spring Boot.",
-    tags: ["React", "TypeScript", "Spring Boot"],
-    image: blog,
-    link: "https://blog-pessoal-react.netlify.app/",
-  },
-  {
-    id: "falamemo",
-    name: "FalaMemo",
-    description: "Aplicação web em React publicada na Netlify.",
-    tags: ["React", "TypeScript"],
-    image: falaMemo,
-    link: "https://falamemo.netlify.app/",
-  },
-  {
     id: "jactoflow",
     name: "JactoFlow",
     description:
@@ -195,6 +133,16 @@ export const projects: Project[] = [
     link: "https://quebra-cabeca-hooks.netlify.app/",
     repo: "https://github.com/Ingridaquino/Quebra-cabe-a-de-hooks-Vue-React-e-Angular",
   },
+  {
+    id: "puzzle-lab",
+    name: "Puzzle Lab: JS & Reactivity Under the Hood",
+    description:
+      "Quebra-cabeça para crianças (a partir de uns 10 anos) que mostra o que acontece por dentro do JavaScript e do Vue 3. São quatro fases: Stack e Heap, computed e watch, Proxy e toRaw e a fila do Event Loop. As peças podem ser arrastadas, tocadas ou encaixadas pelo teclado, com o robô Bit dando dicas, estrelas e confete na vitória.",
+    tags: ["Vue 3", "Vite", "JavaScript", "Reatividade", "a11y"],
+    image: puzzleLab,
+    link: "https://puzzle-reativi.netlify.app/",
+    repo: "https://github.com/Ingridaquino/Puzzle-de-reatividade-JS-e-Vue",
+  },
 ];
 
 export type Arc = {
@@ -216,7 +164,6 @@ export const arcs: Arc[] = [
     summary:
       "Primeiro contato com a web: HTML, CSS e JavaScript puro. Layouts, DOM e as primeiras chamadas de API.",
     stack: ["HTML", "CSS", "JavaScript"],
-    projectIds: ["ballebot", "todo", "cep"],
   },
   {
     number: "02",
@@ -225,7 +172,6 @@ export const arcs: Arc[] = [
     summary:
       "Componentização, estado e TypeScript. Também o primeiro full stack, com React conversando com uma API em Java / Spring Boot.",
     stack: ["React", "TypeScript", "Java", "Spring Boot", "MySQL"],
-    projectIds: ["bookstan", "squirtle", "blog", "falamemo"],
   },
   {
     number: "03",
@@ -240,9 +186,9 @@ export const arcs: Arc[] = [
     title: "IA encontra IA",
     jp: "人工知能編",
     summary:
-      "Novos horizontes: um sistema de gestão industrial feito em equipe na Univesp, experimentos com agentes e subagentes de inteligência artificial, um storybook de componentes que se explicam sozinhos e um quebra-cabeça para entender os hooks de React, Vue e Angular.",
+      "Novos horizontes: um sistema de gestão industrial feito em equipe na Univesp, experimentos com agentes e subagentes de inteligência artificial, um storybook de componentes que se explicam sozinhos e quebra-cabeças que ensinam hooks e reatividade por dentro.",
     stack: ["Vue 3", "Projeto Integrador", "Agentes de IA", "Documentação interativa"],
-    projectIds: ["jactoflow", "agentes", "puzzlebook", "hooks"],
+    projectIds: ["jactoflow", "agentes", "puzzlebook", "hooks", "puzzle-lab"],
   },
   {
     number: "05",
